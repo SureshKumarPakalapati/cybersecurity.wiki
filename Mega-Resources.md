@@ -32,6 +32,6 @@
 - [Complete Ethical Hacking Bootcamp 2021 Zero to Mastery] (https://mega.nz/folder/dsxmzT4D#E-jUcYc214Ql2PizI54GLg)
 - [Personal Development Life Coaching Certification Accredited] (https://mega.nz/folder/F0EWkDrZ#iGDUIAja8V6n2iKEfx9r_A)
 - [website hacking by attackarmy] (https://mega.nz/folder/phpmGDpI#E_54SB3jOkucoxLM_VF4RQ)
-- [] ()
+- [​ HACKING | CRACKING | PACK] (https://mega.nz/folder/w6B3ySAb#2KNFKHFiLYEE9iYp--Z68Q)
 - [] ()
 - [] ()
