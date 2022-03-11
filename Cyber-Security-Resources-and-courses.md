@@ -303,10 +303,6 @@ Advance Penetration Testing
 
 [Programming Books](https://drive.google.com/open?id=19HFLJrwjLrzp1JXHfM4hq2VW3sjCy7Kh)
 
-Udemy paid courses
-[Link 1](https://mega.nz/folder/H4oUUS4S#stjk6vsvMrorO3oZOGQX3g)
-[link 2](https://mega.nz/folder/Sw8Qgarb#zqBiBYbth58oncNOHon8eg)
-
 [Crypto Currency Course](https://drive.google.com/drive/folders/1wkopIbIkwaAlGZ-aLABQddJ_nj1URQo2?usp=sharing)
 
 [ALL Type Of Campus Placements Resources](https://www.crackingfactory.cf/2021/06/all-type-of-campus-placement-previous.html)
