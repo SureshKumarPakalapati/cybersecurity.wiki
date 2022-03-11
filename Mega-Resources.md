@@ -27,7 +27,7 @@
 - [How Hackers Create Undetectable Malware and Viruses] (https://mega.nz/folder/5V4R3QyC#3NaPApDjgZzBbaum-EeLSg)
 - [Udemy - learn-cracking-wi-fi-passwordskeys-wepwpawpa2] (https://mega.nz/folder/bGBx0LiL#3RUrPGSgN5_WfkvPIIaEhQ)
 - [Cybrary - Advanced Penetration Testing] (https://mega.nz/folder/3TRG2IiK#cYUfjdBRz4FlsfZFedx4NA)
-- [] ()
+- [Ethical Hacking - CTF Walkthroughs] (https://mega.nz/folder/l7B00TyL#a3mH425zcaBuILkWJ5h3FQ)
 - [] ()
 - [] ()
 - [] ()
