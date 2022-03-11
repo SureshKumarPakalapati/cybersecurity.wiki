@@ -19,4 +19,4 @@
 - https://mega.nz/folder/KLA0QTz8ybhyC9sSkArGXudQvKTrw
 - https://mega.nz/folder/xDBggB5R#__8JJX9IVYZKaOxNTWX2ww
 
-- [Ethical Hacking/Penetration Testing & Bug Bounty Hunting v2] (https://mega.nz/folder/A2QUjJYR#Vv0xbGm30InMD5kG_tQSWw)
+- [Ethical Hacking/Penetration Testing & Bug Bounty Hunting v2](https://mega.nz/folder/A2QUjJYR#Vv0xbGm30InMD5kG_tQSWw)
