@@ -5,7 +5,7 @@
 - [@H4CKT3R_bot](https://mega.nz/folder/WvIlFCLQ#KHWbWS4Ez57R3jCdpYdREw)
 
 [🥵700GB+ Of Udemy premium courses 🥵]
-(- https://mega.nz/folder/efY0AR4T#0jnk5etjz1jfX2kmhvdJYw
+- https://mega.nz/folder/efY0AR4T#0jnk5etjz1jfX2kmhvdJYw
 - https://mega.nz/folder/1DRUUBoR#K1ywmHQSe3SnqjpWkV0o7g
 - https://mega.nz/folder/FSZHwKBa#iGFBQB78N-gUs4KCl31B9g
 - https://mega.nz/folder/11IDBAgA#aZ0mCPN8EuwX3lP3tBT7Zw
@@ -17,4 +17,4 @@
 - https://mega.nz/folder/3GhkAJwD#gRdopc_Uz23qmxPxi3rWgQ
 - https://mega.nz/folder/XHoiCDgC#oMbKU6pHPzV-6l9qBQcBbw
 - https://mega.nz/folder/KLA0QTz8ybhyC9sSkArGXudQvKTrw
-- https://mega.nz/folder/xDBggB5R#__8JJX9IVYZKaOxNTWX2ww)
+- https://mega.nz/folder/xDBggB5R#__8JJX9IVYZKaOxNTWX2ww
