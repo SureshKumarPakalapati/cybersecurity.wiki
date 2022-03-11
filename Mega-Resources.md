@@ -1,4 +1,4 @@
-- [Pentester Academy] (https://mega.nz/folder/CBk2hZ7Y#RcM7lTvA1Gilj2v_SIw6dg)
+- [Pentester Academy] (https://mega.nz/folder/CBk2hZ7Y#RcM7lTvA1Gilj2v_SIw6dg , https://mega.nz/folder/vaQHlIQb#i8B7gVZmR46O2FC67U15UA)
 - [Practical Ethical Hacking - The Complete Course] (https://mega.nz/folder/eAsVxCjI#aNZbZnonP26zJkDB1I1Wiw)
 - [50 GB OF HACKING COURSE] (https://mega.nz/folder/M59mzDQD#pciuQ7tSMkYeEwROCIZuLA)
 - [Advance Social Media Hacking Course Using Android phone In_2020] (https://mega.nz/folder/NLoWTZ5b#foX6MUseq8bNWirF_3eS1A)
