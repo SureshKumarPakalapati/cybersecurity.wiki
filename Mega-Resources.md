@@ -33,5 +33,12 @@
 - [Personal Development Life Coaching Certification Accredited] (https://mega.nz/folder/F0EWkDrZ#iGDUIAja8V6n2iKEfx9r_A)
 - [website hacking by attackarmy] (https://mega.nz/folder/phpmGDpI#E_54SB3jOkucoxLM_VF4RQ)
 - [​ HACKING | CRACKING | PACK] (https://mega.nz/folder/w6B3ySAb#2KNFKHFiLYEE9iYp--Z68Q)
-- [Blackhat Series] (https://mega.nz/folder/TeJFyKQB#D--r-OIkb_HUbk1MXByhuA https://mega.nz/folder/reQzBYrD#d1YDMtZ-kj2MckLBSCUz1w https://mega.nz/folder/T6ggxA7b#LPCzudLj36OxXgsM4lsEqA)
+- [Reverse Engineering and Exploit Development Course] (https://mega.nz/folder/F4wn1aLZ#d0wRBRUXKauTuGf3fs1uAA)
 - [] ()
+- [] ()
+- [] ()
+- [] ()
+- [] ()
+- [] ()
+- [] ()
+
