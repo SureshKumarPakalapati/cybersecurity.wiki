@@ -20,3 +20,4 @@
 - https://mega.nz/folder/xDBggB5R#__8JJX9IVYZKaOxNTWX2ww
 
 - [Ethical Hacking/Penetration Testing & Bug Bounty Hunting v2] (https://mega.nz/folder/A2QUjJYR#Vv0xbGm30InMD5kG_tQSWw)
+- [🔰Computer Hacking Forensic Investigator (CHFI) | All Course Materials🔰] (https://mega.nz/folder/FbByRTJD#GRoMWJpwZg_mFDroNHm6aQ)
