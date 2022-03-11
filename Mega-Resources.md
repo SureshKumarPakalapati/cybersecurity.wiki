@@ -23,5 +23,5 @@
 - [🔰Computer Hacking Forensic Investigator (CHFI) | All Course Materials🔰] (https://mega.nz/folder/FbByRTJD#GRoMWJpwZg_mFDroNHm6aQ)
 - [ADVANCED HACKING - CRACKING METHODS BUNDLE] (https://mega.nz/folder/2dozgRbZ#0nm5BaIgW0Hw0vUxjgHt8g/folder/uNhyGYBB)
 - [8 IN 1 HACKING AND CRACKING PACK] (https://mega.nz/folder/w6B3ySAb#2KNFKHFiLYEE9iYp--Z68Q)
-- [] ()
+- [Software Ethical Hacking - How to Crack Software Legally] (https://mega.nz/folder/XWRjVAAA#_kLgDVCfVTGAuFTDRsk1WQ)
 - [] ()
