@@ -210,7 +210,7 @@
 - [eLearnSecurity - Hacking Courses] (https://mega.nz/folder/fqognSKY#cMa-JNPgLgTikrpI-JqMdQ)
 - [OffensiveComputerSecurity] (https://mega.nz/folder/adpgWYgJ#HSr97HTDUGY1E_rv0hu9Zw)
 - [Myhackersworld Stuff] (https://drive.google.com/drive/folders/1DVVppDVzGQxDJCKJDtxYoDLCLS1SR8So)
-- [] ()
+- [Good Stuff] (https://ayaztechy.blogspot.com)
 - [] ()
 - [] ()
 - [] ()
