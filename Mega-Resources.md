@@ -211,9 +211,6 @@
 - [OffensiveComputerSecurity] (https://mega.nz/folder/adpgWYgJ#HSr97HTDUGY1E_rv0hu9Zw)
 - [Myhackersworld Stuff] (https://drive.google.com/drive/folders/1DVVppDVzGQxDJCKJDtxYoDLCLS1SR8So)
 - [Good Stuff] (https://ayaztechy.blogspot.com)
-- [] ()
-- [] ()
-- [] ()
 # Burp Suite Hacking course Bug & Bounty and Web Hacking 
 - [1) Introduction ] (https://mega.nz/folder/eM8RkKDI#9SdZ2Xl2hVqBlcmZXtTCSA)
 - [2)  Getting Started with Ethical Hacking Lab Setup] (https://mega.nz/folder/HdtXgSbY#UMtTyZwueUKW2GwK7GG4xw)
@@ -227,3 +224,446 @@
 - [10) Cross Site Scripting(XSS) Vulnerability] (https://mega.nz/folder/KU9BBQIJ#DKB3fTUMNXlfBLZYZE2JFg)
 - [11)  Various Injection Vulnerabilities and Attacks] (https://mega.nz/folder/zcsliIpb#x_NbLw7vCPK6b0vqhD4PWA)
 - [12) Cookie Session Vulnerability Crash] (https://mega.nz/folder/iB8lRSDa#46GhOEVqXEfWwvwdN1-YMA)
+
+# Unsorted Stuff
+Malware
+========
+Kaspersky Malware Reverse Engineering and Analysis
+
+Download:
+https://mega.nz/folder/u5JnhCga
+Password : _PwXA4xcKRzK5hKwDq7eeA
+
+Fireeye Malware analysis Crash
+
+Download:
+https://mega.nz/folder/b1wATAwY
+Password : z54sl7M7_a4m44YpV8ThBQ
+
+The Beginner Malware Analysis Course
+https://mega.nz/folder/sM1AySBD#XNkUqhOfIZkmdZFjUKITWg
+https://mega.nz/?fbclid=IwAR2QE26zMPFRLsSzg923Due1C5mRuoPPj_JjBOZgaAikY1XHuS_W1HVvsqU#F!sM1AySBD!XNkUqhOfIZkmdZFjUKITWg
+
+FIREWALLS
+==========
+
+Udemy - Cisco Firepower Threat Defense (FTD)
+https://mega.nz/folder/euRGDLQR#CfPjdoPyW6W08U-CcCRtSw
+
+Cybeer Ops
+https://mega.nz/folder/SrYTBCyK#jDyhmDibFhmp3yRD6ItlRw
+
+Fortinet
+https://mega.nz/folder/haoCxQRK#FrJrFeO2k_EbwWCk6p5pzw
+
+Udemy - Introduction to Fortinet and Fortigate Firewalls
+https://mega.nz/folder/iSJk1RCB#ihliNLFrM-c5WSoLRhVt6A
+
+Udemy - Implement and Deploy Fortigate Firewall
+https://mega.nz/folder/Pf4QTToa#q-zKICGOw-Mq5kx4vbcTOw
+
+Udemy - Fortinet FortiGate Firewall 5-in-1 Training Bundle Course
+https://mega.nz/folder/yDgSSDjZ#EcWVvzi4mj0ksB4ijpptaQ
+
+Checkpoint
+https://mega.nz/folder/WhpWkaqA#gMlc3krp9P0VDi-2KURLDA
+
+Udemy - Cisco Firepower - Learn Advanced Network Security
+https://mega.nz/folder/7qZG0L4J#kCb7hxO7MQr5m88hT1iyXQ
+
+Udemy - Cisco Firepower - Learn Network Security Basics - Firewalls
+https://mega.nz/folder/GyBRWCRa#G7aZO-UbVBSiEIIFa1xdhQ
+
+CBT Nuggets - Firepower Threat Defense (FTD), by Keith Barker
+https://mega.nz/folder/gSAQWJiC#WDxSERhzQpAVmNjkWuKncQ
+
+INE - Implementing Cisco ASA Firewalls, by Brian McGahan
+https://mega.nz/folder/1113DKCY#br6D622BxU2AdsxXIZvx4A
+
+Cisco ASA Express Security
+https://mega.nz/folder/Vt8BFA5Y#BkWb5DP1CCglD6o7uH_HsA
+
+Cisco ASA 5500-X Series Next-Generation Firewalls
+https://mega.nz/folder/Qh8XBaLa#RIpG5zF7Tcac6b5uxptIZQ
+
+Fortinet
+https://mega.nz/folder/KspSjIjK#vzeAE1CXYnDFwU8H6EZz_g
+
+Udemy - A Deeper Dive in Cisco Firepower Threat Intelligence & More
+https://mega.nz/folder/auBHlKLQ#t2MntASbzhPzX78U-ZhsWA
+
+SNCF
+https://mega.nz/folder/4PwWhYIK#4IXWiOrrshBICz0HbhPfVg
+
+Pluralsight - Introduction to Firewalls, by Ross Bagurdes
+https://mega.nz/folder/bOYCgDaI#LOur8fcsPCfzJwsirRzzMw
+
+CBT-Getting-Started-with-Palo-Alto-Firewalls-v8.x
+https://mega.nz/folder/M2ARlKbT#P5-pS0E-QZroCEe4kz1Wqw
+https://mega.nz/folder/M2ARlKbT#P5-pS0E-QZroCEe4kz1Wqw/folder/wzYFnSIA
+
+CBT-Using-Palo-Alto-v8.x-Advanced-Features
+https://mega.nz/file/oWQB0aSI#6Y2YI290NQxW8XwtBeWFDEw7MMqf5pS-6_mF-StPa6s
+
+Ethical Hacking
+================
+
+SDR for Ethical Hackers and Security Researchers
+https://mega.nz/folder/QZJ0SSgR#e4gqhlFtyENIwS3wONcngg/folder/4NYkxK4A
+
+Security
+https://mega.nz/folder/2x9Q2SQY#bAbl9-naw0rwCk67M1o4lg
+
+Software Ethical Hacking - How to Crack Software Legally
+https://mega.nz/folder/XWRjVAAA#_kLgDVCfVTGAuFTDRsk1WQ
+
+Udemy - Wi-Fi Hacking with Kali, by Amit Hudda
+https://mega.nz/folder/GYsm3aYI#9_TbItLcEf-1Yd6yxZSKDw
+
+Udemy - Windows Privilege Escalation for Beginners, by Heath Adams
+https://mega.nz/folder/HM0kjSbT#YUR36TSqxjWADtOpTeAIdg
+
+Udemy - Windows Privilege Escalation for OSCP & Beyond!
+https://mega.nz/folder/mEVTGK7L#-Hlm58SLNCMvfv8Lrr28rQ
+
+Udemy - The Complete Cybersecurity with Cloud Computing
+https://mega.nz/folder/SQVDgaSa#uvv61jnL0bhTmOiM-8OtrQ
+
+Udemy - The Complete Cyber Security Course - Hackers Exposed Volume1
+https://mega.nz/folder/WdlUSKxD#5yaTaghnaYafqpiIou_h-g
+
+Udemy - The Complete Android Ethical Hacking Practical Course CAEHP
+https://mega.nz/folder/fZM3CQRL#2tAlx3sBE9ATxaW0dpgk2Q
+
+Bug Bounty Hunting - Offensive Approach to Hunt Bugs
+https://mega.nz/#F!Ge4gmSIL!lW-7XC2DnEKryjXie35APw!mGw30bCI
+
+Offensive Soft Exploitation
+https://mega.nz/folder/6yIGUS6S#emCYnM2TH2o_rUPf4FSVdQ
+
+Lynda - Learning Android Malware Analysis
+https://mega.nz/folder/CoJhAQTQ#AmEegH_cQGefqrIBXoWU0w
+https://mega.nz/folder/AeYAWY6Q#AtBfij6tT7BCiZeCqXkF-w
+
+Computer Hacking and Forensics_Cybrary - (2020)
+https://mega.nz/folder/cBoHGTJJ#RtujAAD5t1eqYnobAIfSwA
+
+Deep Web Mastery - Mastering Deep Web
+https://mega.nz/file/CK5DQAzK#oaRQXnYa7EI7tBeX9z4cZZHpS2tycwNODedBzNMJ2EY
+
+EC-Council ECSA v10 Courseware and Instructor Slides
+https://mega.nz/file/rs4FSK5J#vBmNQv6V6E-1CV9udU0uk8oMutoPSPKfD6a4Dccsya8
+
+Enterprise Penetration Testing and Continuous Monitoring
+https://mega.nz/folder/RQNnVSIb#5eQVVTBfztDcEQ6CzQZ5Qw
+
+Udemy - Kali Linux - Complete Training Program from Scratch
+https://mega.nz/folder/qEthVCjS#AsSx6gs6eWYD2LXN4e6Hzg/folder/iJFGFYJA
+https://mega.nz/folder/qEthVCjS#AsSx6gs6eWYD2LXN4e6Hzg
+
+Malcolm Shore:
+https://mega.nz/folder/zMN00AKJ#V9ZTkIgJiE03YJDDwHe9Jw
+
+Udemy - CompTIA Security+ Certification (SY0-501) The Total Course
+https://mega.nz/folder/hBtTFIxJ#5eOP0YM5yWL2lcmdMAK_Hg
+
+CompTIA CySA+ (CS0-002) Complete Course & Practice Exam
+https://mega.nz/folder/kQtw1BDT#-byYv3N5nucitJAVeviBEQ
+
+Udemy.com - Docker_and_Kubernetes The Complete Guide (2018)
+https://mega.nz/?fbclid=IwAR2skOZGJ8p1RsfPxQ-rMH1l03_ImulaTzsVv-qgKCZGgtK13Y1oVO2TOzs#!9F8F1AZY!m7XupLkkeHiDEXD7yPh-e17Cm0DyPLUACoIHPTBWPns
+
+Malcolm Shore's Cyber Security Courses until Oct 10, 2019 [Lynda]
+https://mega.nz/?fbclid=IwAR0pOUq9k4HQvwOqk6xHM8tSTdjMFpWWNzj1c86J1vvIMppfj5o4kAUfQUs#F!quh1mARR!cSafgcGnHP03SXmspSrTDA
+https://mega.nz/?fbclid=IwAR2LoQtXVVxllrGrQE_gtGcFDaICHrFMFb_-BJbuISZrKWigM3RSYeEWoL8#F!quh1mARR!cSafgcGnHP03SXmspSrTDA
+
+Assembly Language and Shellcoding on Linux
+https://mega.nz/#F!qpwyzaIS!4gJhi-ZndCAm0-alNlAc_w!2tREFbCJ
+
+Linux Academy By WhiteHat
+https://mega.nz/folder/qgZE1KyL#h_07x-_XE0O8WODhCqdO7A
+https://mega.nz/folder/EyAjDaxS#yx7XDpk-qbKkzhiaveZNLw
+https://mega.nz/folder/WAFCAKBC#fXPbPBiRzgwv-oxTwyTnsQ
+https://mega.nz/folder/EyAjDaxS#yx7XDpk-qbKkzhiaveZNLw
+
+Recon for Ethical Hacking Penetration Testing Bug Bounty
+https://mega.nz/folder/hxNDHKRZ#0B91fH3xNSupfZh_c2zDNQ
+
+Cross Site Scripting(XSS) Hacking Course Beginner to Expert
+https://mega.nz/folder/V9oxXYTA#PycmY3YPBN-_oh3hgKHsng
+
+Udemy - Real World Ethical-Hacking
+https://mega.nz/folder/UoZEmTzL#amnRu_73PiuoAcWNl-5q4w
+
+Udemy - Practical Malware Analysis - Dissecting Malicious Software
+https://mega.nz/folder/tpgk1apY#eb3GCTeK8FhB5McloZOaJw
+
+CBT Nuggets - BackTrack and Kali Linux, by Keith Barker
+https://mega.nz/folder/CXRW2J7L#VV0MuPyUSM1N7JeXdZzXnQ
+
+ITProTV - OpenVPN in Linux.2.3
+https://mega.nz/folder/yTxQED5b#cXkAMWNApxarKGyiumY0dQ
+
+Security+
+https://mega.nz/folder/H3pH0ACB#OEtXp59qZIqMh7oQI5Gcdg
+
+CISA
+https://mega.nz/folder/T2x0waZK#Ok09MXLc4ULlLefQ-5ct_w
+
+Pluralsight - Automating Networks with Python
+https://mega.nz/folder/vxhCzaZR#WfFWZ_BiWRkvBlIAXYp-JA
+https://mega.nz/folder/K8shGCxT#U_DB8890WQRBOuXTtL72AA
+https://mega.nz/?fbclid=IwAR1ww0X7U3pOVw5Ko8ieMnpZ6vlG_W6wFUiWH4epRyVB72XAdiE-3gzfpqs#F!K8shGCxT!U_DB8890WQRBOuXTtL72AA
+
+CBT Nuggets By WhiteHat
+https://mega.nz/folder/K2AUCS4J#Ttijg6zI0i3SXSm6hOYhxg
+
+Pentestmag Course Collection
+https://mega.nz/folder/bY8HUa7A#SfXOHkrD-PoCk8en7YCBfg
+Decrypt: SfXOHkrD-PoCk8en7YCBfg
+
+Udemy - Learn Cracking WiFi Passwords keys wep-wpa-wpa2
+https://mega.nz/folder/bGBx0LiL#3RUrPGSgN5_WfkvPIIaEhQ
+
+Learning Kali Linux
+https://mega.nz/folder/6S5lETCK#apw2P95QwEGC13QlVlcpEA
+
+LinuxAcademy - Google Cloud Platform Essentials
+https://mega.nz/folder/MlhCAKIQ#E0iCML6-hYQkmnLLN7JGDw
+
+Packt - Kubernetes in 7 Days
+https://mega.nz/folder/1RtiDQyS#DBbd5iQDC7AOBiK8QdRt8g
+
+Udemy - Practical Ethical Hacking - The Complete Course
+https://mega.nz/folder/rlYU0KBC#xE3EQgXWTPq1z8D6qvAdRA
+
+O'Reilly - Professional Guide to Wireless Network Hacking and Penetration (video series)
+https://mega.nz/#F!QDwBiZKQ!mbFoJ_98E0JhdyFI3HErvQ
+
+The Complete Wireshark Course
+https://mega.nz/#F!MYc1hAzB!jEDXV9BJwxiQnkAbn2aj9Q
+
+Red Team Penetration Testing
+https://mega.nz/#F!8coSCAZI!XbmRdUSlczb92crTy7ILlw
+
+Expert Ethical Hacking
+https://mega.nz/#F!RagUkILJ!xdLgeiTf2q6t-NbwaCyhVw
+
+Pluralsight - Citrix Networking Deep Dive
+https://mega.nz/?fbclid=IwAR1bKRXm3icrqImuCHoeZReDFPeuwWCyVkGolxnml9Q92b_nfcHeOPSRXYE#F!Nu4mkZhZ!CCQHFtR17BNJ1c4s3ZAypg
+
+CBT Nuggets - White Hat Hacking V10
+https://mega.nz/#F!ETBVnQbL!K0n0aPnqwuPYsReO4eswVw
+
+CEH V10 Lab Tools
+https://mega.nz/?fbclid=IwAR1nxJx2Wu62GOKfzmIClBSCGUD8EOML_7kobQXv4qIVEOpuxSRYj-2tzaY#F!CYkS1IxZ!xfOSN0FR02OdXDp-8gTj-Q
+
+SOC Analyst Training With Hands-On To SIEM From Scratch
+https://mega.nz/?fbclid=IwAR0TcaIr1QrpBsD3TE7gvWhJaVe-XdbHs7PrujstjBLiiDx0R8d9a0PpVdw#F!Lnp11YrB!5wxmJmEjuuZeMMFE3mYzXA
+
+Ethical Hacking Masterclass [Video
+https://mega.nz/folder/G24zkRaR#StVqG31-GD3BcqCuB2cn1g
+
+Udemy - Bug Bounty Android Hacking
+https://mega.nz/folder/h4hHGIYa#2ta4n94iQNnVzpJToVPLVw
+
+VMware vSphere 6.5 (VCP6.5-DCV)
+https://mega.nz/folder/xu5FUaDT#7XElKoP4WpD-hzQ1UUPcKA
+
+CompTIA CySA+ (CS0-001) Complete Course and Practice Exam
+https://mega.nz/folder/66pXSYTT#GjbQkKXxT3dIWx-w5a47LA/folder/LvhDmYrK
+
+Livelessons - The Complete Cybersecurity Bootcamp (Video Collection) Threat Defense, Ethical Hacking, and Incident Handling (29.1GB)
+https://mega.nz/folder/7c0UGQAR#EIx_PCbO_G7X2m8eCxCOKA
+
+Udemy - Splunk Hands on The Complete Data Analytics using Splunk
+https://mega.nz/folder/6EF33ACb#ddOHKxl7pbElr2BY_PQYZg
+
+The Courses
+https://mega.nz/folder/TyhGnIiR#XlHwR6qa4cZ3Tl1bSm2-QA
+https://mega.nz/folder/uHgySY7K#zHPoIsqBOL8QNG6aB7IPRQ
+https://mega.nz/folder/GtZmmKLa#k9GWWVAKEwKL26Z2Vkh65A
+https://mega.nz/folder/31dBDIyT#SMyMn-7oenbkcF0hWr6avA
+https://mega.nz/#F!HuRDVarb!-1HzfXdosbgbFGv1o4FMFQ
+https://mega.nz/#F!31dBDIyT!SMyMn-7oenbkcF0hWr6avA
+
+Carding Videos By Hacking World
+https://mega.nz/folder/uWxxHQQS#UravHJJfnhisXfQdcemT_w
+
+Microsoft:
+=================
+Microsoft Azure Courses.
+https://mega.nz/folder/9UZVzYRR#2I8HAP9jdi5Ix7lXXKEdrQ
+
+Apress - Azure Networking Fundamentals - A Baseline for Understanding Networking in the Cloud
+https://mega.nz/folder/QYRACS5C#tM2TqISChgv-nMEIUjIfVg
+
+Azure fundamentals (AZ-900)
+https://mega.nz/folder/9Vk0FaZR#WFgGdnf-AT1Auw6-q97b-Q
+
+Pluralsight - PowerShell Getting Started, by Michael Bender
+https://mega.nz/folder/yLIShLBJ#P_IvKq9Hri5TtHGz99EXmg
+
+AWS:
+=======
+Udemy - AWS Amazon S3 Mastery Bootcamp (2019)
+https://mega.nz/folder/xFJVkQSD#GY4LbicL9NGlU6Eo4bZUiw
+
+Udemy - AWS Certified Solutions Architect – Associate (2018)
+https://mega.nz/?fbclid=IwAR18qNIBuVeIs9yPDiLqEU-u9WO6oky0Rl80AySuMfTZP3MaeyiastfDB9o#F!ObwkFIKa!3hWzDxoNP2QYcSLNTEIlZA
+
+Linux:
+=========
+Pluralsight - Linux Command Line Interface (CLI) Fundamentals, by Andrew Mallett
+https://mega.nz/folder/uGJWlB5b#NHuySL1mT22Jhk6Afcen8A
+
+Pluralsight - Linux Installation and Initial Configuration, by Andrew Mallett
+https://mega.nz/folder/TC40CZAC#3uRQW10-mYOu56FFGuI-4Q
+
+Packt - Linux Server Administration Made Easy with Hands-on Training, by Cliff Krahenbill
+https://mega.nz/folder/Se4iibIb#6rRw-cd8Cucz-ScZ5nCl4w
+
+LiveLessons - Linux Fundamentals
+https://mega.nz/folder/Ob5EjTzQ#ymhA37JtfR_uQ7SGK39i0Q
+
+Linux Server Administration Made Easy with Hands-on Training
+https://mega.nz/folder/7GZQSTrb#3rjYtnHq0bSDpgntdMpTVw
+
+ITProTV - RHEL8
+https://mega.nz/folder/aWI0yZxY#gpjqy2TmjSlmk8ZwQIvA3w
+
+Packt - Linux for Network Engineers Practical Linux with GNS3, by David Bombal
+https://mega.nz/folder/DK4inTgK#ikZMko-qCwA8hhNs_jAzGQ
+
+Linux Academy - Linux Foundation Certified Engineer (2019)
+https://mega.nz/folder/7xkzhQID#9KFPQdQfrToABn-W7g6gww
+
+Forensics:
+============
+CHFI Official Forwarded by Cehpoint
+https://mega.nz/folder/X7oEEKwS#xim9vAGVUAtagDl0f9xKiA
+
+Computer Hacking Forensic Investigator (CHFI) 720P
+https://mega.nz/folder/o8o3AADR#UV0vrpnmAYlJF1DMy7WWYA
+
+Cisco
+============
+Udemy - Computer Network Cabling - Ethernet Wiring Infrastructure
+https://mega.nz/folder/3uITBKYb#NDrVWKpADy-tBGWwV15i-w
+
+Udemy - Computer Networking - Go from Zero to Hero (2020)
+https://mega.nz/folder/2rBgQRyC#ksARH33ptjYqe3utKfic8A
+
+CBT Nuggets - CCIE RS v5:
+https://mega.nz/folder/QBt21CjL#W1_p5ESIhI23QgIHWkW5aw
+
+MikroTik
+https://mega.nz/folder/AfwVEDgR#WAa2Tu-C8fp9qSHTmCgI3Q
+
+Udemy - Complete Cisco Network Security Secure Routing and Switching
+https://mega.nz/folder/O2JmHLgK#B7LNbI8wBziYBeWZ0mRZ5g
+
+Network Protocol Deep Dives
+https://mega.nz/folder/SvRmxJ5D#Ok2Jo8kpoUY0uTAijLjbfQ
+
+RouteHub - Juniper SRX
+https://mega.nz/folder/LLAjma6R#-7I5LLpaRGCQTUEyI3Djjw
+
+CLCOR
+https://mega.nz/folder/QDYGzYhD#W4AaLlx3XeNigAjFOYaagw
+
+ENCOR
+https://mega.nz/folder/9ORGAYhI#EzK6bBvkZzE5R8tGVlOrzA
+
+ACI - Network Centric
+https://mega.nz/folder/BF11gDYS#unBsyl-NjwFllRZmfeh_ZA
+
+Pluralsight - Troubleshooting Slow Networks with Wireshark
+https://mega.nz/folder/Dxdy2Y7Z#PR_HOhhs9CWJr8wAJ-opAQ
+
+All courses
+https://mega.nz/folder/rI4n0QRJ#BXwBsQG2SONep_g5B4LBJA
+
+Cisco Tetration
+https://mega.nz/folder/VTp1xQqI#MOzvwv3xFxeCikbOgj4bNw
+
+CCNA-Security - alvinthura.blogspot.com
+https://mega.nz/file/NfhCxY7R#Ot5EZxKj3vxVGj6j1G8aBEzGI_0_K8IBt3DAelQig1U
+
+CCNP Security 300-71x5 SISE CIsco Learning Network Video
+https://mega.nz/#F!NWxRmTwa!4UIJiUZfw5rR4DfopBI7yg
+
+CCNP Security 300-735 SAUTO CIsco Learning Network Video
+https://mega.nz/#F!QGwHxTQJ!SgbFLF9j81kSVeWKY0WQNA
+
+CCNP Security 300-710 SNCF CIsco Learning Network Video
+https://mega.nz/#F!4PwWhYIK!4IXWiOrrshBICz0HbhPfVg
+
+CCNP Security 350-701 SCOR CIsco Learning Network Video
+https://mega.nz/#F!UbwVHBQR!tAonNzVNbAbG3UW2XYPUJA
+
+CCNP Security 300-730 SSVPN CIsco Learning Network Video
+https://mega.nz/#F!8PQCkYRb!nBPBNPXOs5S4cq4NBzsibw
+
+CCNP Security 300-725 SWSA CIsco Learning Network Video
+https://mega.nz/#F!JbxjFL7Q!uAydNshonr4BQInILcO8-w
+
+CCNP Security 300-720 SESA CIsco Learning Network Video
+https://mega.nz/#F!IO41lYgT!F6gNwt6RhnqbPY6vGPdrYw
+
+Designing and Implementing Cisco Network Programmability (NPDESI) v.1.0
+https://mega.nz/folder/WVIxSR7a#2kGxTOtyyYHGC-Rce0gbHA
+https://mega.nz/folder/kQ4WRAbD#qHJJyfLuLJcKht3VklHQ4A -Updated one
+
+CCNA Data Center DCICN 200-150 & DCICT 200-155
+https://mega.nz/#F!Ek5RABhR!ex2c5WgXAxzA3U8AUDnLvg
+ 
+INE CCIE 4.1 ISP videos  
+https://mega.nz/#F!okgTlAqZ!Ago1QlFdc4eRRafGw_tsJQ
+
+Hackpack
+===========
+HACKDROID by Mr.SAGE (@thehackingsage)
+https://mega.nz/folder/jddEnKgY#ELvIqtW1xzDFwn3ZhpXBWQ
+
+Hack Pack By MintiModz
+https://mega.nz/folder/AnoDUbaa#OJBICNlxDgg5uvgmDIWIGA
+https://mega.nz/folder/gYd1yaLI#z9RoV7G7ehVX79XU4964EQ
+
+Hack Pack 2020
+https://mega.nz/file/AfBwlSCA#oeC7XJECVzjyNRfvrvPrNRmbi41UJPaqOkgyol_eLkU
+
+Books
+=============
+
+Books for hacking
+https://mega.nz/folder/KE8wVSCL#avUDatFAEbKc17peHRCR9Q
+
+Cybersecurity – Attack and Defense Strategies
+https://mega.nz/#!IRJmBCIR!hbxJE1Y16L9xK31Z1Qjs1uGVivqCjmizgFJ03ZhfHhs
+
+Applied Network Security
+https://mega.nz/#!1yxGSQTT!zqq0-cIFkd470TmtCfbhPpnVnKKWdWjCfcZGt-Ulkmw
+
+Others:
+========
+Udacity - Data Science [All Courses]
+https://mega.nz/folder/qrpxSIRD#PClG5ZMHdd5FroIFTT_Z5Q
+
+Pluralsight - Electronics Fundamentals
+https://mega.nz/folder/ey4lXAza#60iJbTDo-UX5iFXvD6PdTg
+
+Complete PHP & MySQL Course 2019 Go From Beginner To Expert
+https://mega.nz/folder/dopG3AjC#1O-bFn7WNKXSORPrT3xNbQ
+
+Udemy - The Modern Python 3 Bootcamp
+https://mega.nz/folder/zfJQyLrT#uvGAaSb7Bs5bggzXXWqosQ
+
+Ansible v2
+https://mega.nz/folder/7yxTiQ7I#NjBu3dLSsuDU1t5bE5t_fA
+
+INE - Automation Bundle (2015)
+https://mega.nz/folder/RAIkXaiA#7nxKPhNUEIYMjt0BviQ4gQ
+
+CBT Nuggets - ITILv4 Fondation
+https://mega.nz/folder/E3oVmKoQ#5ULTMQyuBfA8FWc2v8oNsw
