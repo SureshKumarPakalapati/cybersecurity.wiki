@@ -225,7 +225,6 @@
 - [11)  Various Injection Vulnerabilities and Attacks] (https://mega.nz/folder/zcsliIpb#x_NbLw7vCPK6b0vqhD4PWA)
 - [12) Cookie Session Vulnerability Crash] (https://mega.nz/folder/iB8lRSDa#46GhOEVqXEfWwvwdN1-YMA)
 
-# Unsorted Stuff
 Malware
 ========
 Kaspersky Malware Reverse Engineering and Analysis
