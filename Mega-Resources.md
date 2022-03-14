@@ -670,3 +670,7 @@ https://mega.nz/folder/RAIkXaiA#7nxKPhNUEIYMjt0BviQ4gQ
 
 CBT Nuggets - ITILv4 Fondation
 https://mega.nz/folder/E3oVmKoQ#5ULTMQyuBfA8FWc2v8oNsw
+ 
+# Cyber Security | 200+ GiG Collection
+- https://mega.nz/folder/ZLB3CSwK#EXp6VnwcAEI1WE8xVwZZuQ/folder/0GplzC5R
+- https://mega.nz/folder/ZLB3CSwK#EXp6VnwcAEI1WE8xVwZZuQ/folder/sPo30aoL
