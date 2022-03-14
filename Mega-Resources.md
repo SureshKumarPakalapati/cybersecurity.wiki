@@ -210,7 +210,11 @@
 - [eLearnSecurity - Hacking Courses] (https://mega.nz/folder/fqognSKY#cMa-JNPgLgTikrpI-JqMdQ)
 - [OffensiveComputerSecurity] (https://mega.nz/folder/adpgWYgJ#HSr97HTDUGY1E_rv0hu9Zw)
 - [Myhackersworld Stuff] (https://drive.google.com/drive/folders/1DVVppDVzGQxDJCKJDtxYoDLCLS1SR8So)
-- [Good Stuff] (https://ayaztechy.blogspot.com)
+
+# [Good Stuff to refer] 
+- https://ayaztechy.blogspot.com
+- https://freelearningtech.in/
+
 # Burp Suite Hacking course Bug & Bounty and Web Hacking 
 - [1) Introduction ] (https://mega.nz/folder/eM8RkKDI#9SdZ2Xl2hVqBlcmZXtTCSA)
 - [2)  Getting Started with Ethical Hacking Lab Setup] (https://mega.nz/folder/HdtXgSbY#UMtTyZwueUKW2GwK7GG4xw)
